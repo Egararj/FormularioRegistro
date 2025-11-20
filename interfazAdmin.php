@@ -12,5 +12,6 @@
 ?>
     <br>
     <A href="listaUsuarios.php"><button>Lista Usuarios</button></A>
+    <A href="listaUsuariosBloqueoMasivo.php"><button>Multibloqueo Usuarios</button></A>
 </body>
 </html>
